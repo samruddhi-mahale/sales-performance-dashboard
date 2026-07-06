@@ -133,9 +133,9 @@ git clone https://github.com/YOUR_USERNAME/sales-performance-dashboard.git
 
 ## Author
 
-**Your Name**  
+Samruddhi Mahale  
 Data Analyst  
-[GitHub](https://github.com/YOUR_USERNAME) | [LinkedIn](https://linkedin.com/in/YOUR_USERNAME)
+[GitHub](https://github.com/samruddhi-mahale) | [LinkedIn](https://linkedin.com/in/samruddhi-mahale-61937a2a1)
 
 ---
 *Project completed: March 2025*
